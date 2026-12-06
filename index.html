@@ -86,6 +86,55 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.prismadigital.net.br/#artigo-gestao-comercial-simples",
+      "headline": "Sistema de gestão comercial simples: como organizar vendas e caixa sem planilhas",
+      "name": "Gestão comercial simples: vendas e caixa sem planilhas",
+      "description": "Orçamentos esquecidos e furos no caixa drenam o lucro do pequeno negócio todo mês. Veja como um sistema simples organiza vendas, caixa e pós-venda.",
+      "articleSection": "Gestão",
+      "inLanguage": "pt-BR",
+      "url": "https://www.prismadigital.net.br/#artigo-gestao-comercial-simples",
+      "mainEntityOfPage": "https://www.prismadigital.net.br/#artigo-gestao-comercial-simples",
+      "author": { "@id": "https://www.prismadigital.net.br/#organizacao" },
+      "publisher": { "@id": "https://www.prismadigital.net.br/#organizacao" },
+      "isPartOf": { "@id": "https://www.prismadigital.net.br/#site" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.prismadigital.net.br/#artigo-ia-gestao-escolar",
+      "headline": "Além da burocracia: como a inteligência artificial está transformando a rotina de diretores escolares",
+      "name": "Inteligência artificial na gestão escolar: menos burocracia",
+      "description": "Atas, relatórios e planilhas tomam o tempo do diretor. Veja como a IA automatiza a burocracia e devolve horas para o chão da escola.",
+      "articleSection": "Educação",
+      "inLanguage": "pt-BR",
+      "url": "https://www.prismadigital.net.br/#artigo-ia-gestao-escolar",
+      "mainEntityOfPage": "https://www.prismadigital.net.br/#artigo-ia-gestao-escolar",
+      "author": { "@id": "https://www.prismadigital.net.br/#organizacao" },
+      "publisher": { "@id": "https://www.prismadigital.net.br/#organizacao" },
+      "isPartOf": { "@id": "https://www.prismadigital.net.br/#site" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.prismadigital.net.br/#artigo-conhecimento-resultados-digitais",
+      "headline": "Como transformar conhecimento em resultados reais no ambiente digital",
+      "name": "Como transformar conhecimento em resultados no digital",
+      "description": "O desafio não é falta de informação, é filtrar o que funciona e aplicar. Três pilares para aprender mais rápido e produzir mais no ambiente digital.",
+      "articleSection": "Educação",
+      "inLanguage": "pt-BR",
+      "url": "https://www.prismadigital.net.br/#artigo-conhecimento-resultados-digitais",
+      "mainEntityOfPage": "https://www.prismadigital.net.br/#artigo-conhecimento-resultados-digitais",
+      "author": { "@id": "https://www.prismadigital.net.br/#organizacao" },
+      "publisher": { "@id": "https://www.prismadigital.net.br/#organizacao" },
+      "isPartOf": { "@id": "https://www.prismadigital.net.br/#site" }
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -301,6 +350,30 @@
   .blog-note{margin-top:22px;text-align:center;color:var(--muted);font-size:.93rem}
   .blog-note a{color:var(--teal);font-weight:700;text-decoration:none}
   .blog-note a:hover{text-decoration:underline}
+  .blog-card .spacer{flex:1}
+  .blog-actions{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+  .blog-actions a{font-weight:800;font-size:.89rem;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:40px}
+  .blog-actions a:hover{text-decoration:underline}
+  .blog-actions .ler{color:var(--cyan)}
+  .blog-actions .ext{color:var(--teal)}
+
+  /* Artigos completos do blog */
+  .article-section{border-top:1px solid var(--line)}
+  .article-section.alt-art{background:var(--bg-2)}
+  .article-wrap{max-width:780px;margin-inline:auto}
+  .article-cat{font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--teal);background:rgba(45,212,191,.1);padding:4px 10px;border-radius:999px;display:inline-block;margin-bottom:16px}
+  .article-wrap h1{font-size:clamp(1.65rem,4.6vw,2.35rem);font-weight:800;margin-bottom:22px;overflow-wrap:break-word}
+  .article-body{color:var(--ink-2);font-size:1rem;line-height:1.75}
+  .article-body p{margin:0 0 16px}
+  .article-body h2{font-size:clamp(1.3rem,3.4vw,1.6rem);font-weight:700;margin:34px 0 12px;color:var(--ink)}
+  .article-body h3{font-size:1.12rem;font-weight:700;margin:26px 0 8px;color:var(--ink);font-family:"Sora",sans-serif}
+  .article-body ol{margin:0 0 16px;padding-left:22px;display:grid;gap:10px}
+  .article-body li{line-height:1.65}
+  .article-body strong{color:var(--ink)}
+  .article-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  @media(max-width:480px){.article-cta .btn{width:100%}}
+  .article-back{display:inline-flex;align-items:center;gap:6px;margin-top:26px;font-weight:800;font-size:.9rem;color:var(--teal);text-decoration:none;min-height:40px}
+  .article-back:hover{text-decoration:underline}
 
   /* Processo */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
@@ -713,7 +786,7 @@
 <!-- Sobre -->
 <section id="sobre">
   <div class="wrap about">
-    <div class="avatar reveal" aria-hidden="true"><div><b>D</b><span>Danny Bustamante - Fundador</span></div></div>
+    <div class="avatar reveal" aria-hidden="true"><div><b>DB</b><span>Danny Bustamante - Fundador</span></div></div>
     <div class="reveal">
       <p class="kicker">Sobre</p>
       <h2>Quem está por trás da Prisma Digital</h2>
@@ -732,35 +805,162 @@
     <div class="sec-head reveal">
       <p class="kicker">Blog</p>
       <h2>Blog da Prisma Digital</h2>
-      <p>Artigos e dicas práticas sobre presença digital, educação e tecnologia. Os primeiros textos já estão em preparação.</p>
+      <p>Artigos e dicas práticas sobre gestão, educação e tecnologia para o seu negócio e para a sua escola.</p>
     </div>
     <div class="blog-grid">
       <article class="blog-card reveal">
         <div class="blog-top">
-          <span class="blog-cat">Landing pages</span>
-          <span class="blog-soon">Em breve</span>
+          <span class="blog-cat">Gestão</span>
         </div>
-        <h3>Em breve</h3>
-        <p>Conteúdos sobre como transformar visitas em conversas no WhatsApp: páginas rápidas, textos que vendem e boas práticas para profissionais e negócios locais.</p>
+        <h3>Sistema de gestão comercial simples: como organizar vendas e caixa sem planilhas</h3>
+        <p>Orçamentos esquecidos e caixa furado custam caro todo mês. Veja como um CRM simples organiza funil, faturamento e pós-venda sem planilhas nem sistemas complicados.</p>
+        <div class="spacer"></div>
+        <div class="blog-actions">
+          <a class="ler" href="#artigo-gestao-comercial-simples">Ler artigo <span aria-hidden="true">→</span></a>
+          <a class="ext" href="https://simplecrm-bay-eight.vercel.app/" target="_blank" rel="noopener">Conhecer o Prisma Gestão <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="blog-card reveal">
         <div class="blog-top">
           <span class="blog-cat">Educação</span>
-          <span class="blog-soon">Em breve</span>
         </div>
-        <h3>Em breve</h3>
-        <p>Reflexões e práticas sobre gestão escolar, tecnologia na sala de aula e o uso da inteligência artificial na educação.</p>
+        <h3>Além da burocracia: como a inteligência artificial está transformando a rotina de diretores escolares</h3>
+        <p>Atas, relatórios e planilhas tomam o tempo que deveria ir para o chão da escola. Veja como a IA devolve horas à gestão e o que muda na rotina do diretor.</p>
+        <div class="spacer"></div>
+        <div class="blog-actions">
+          <a class="ler" href="#artigo-ia-gestao-escolar">Ler artigo <span aria-hidden="true">→</span></a>
+          <a class="ext" href="https://wa.me/5512981411069" target="_blank" rel="noopener">Chamar no WhatsApp <span aria-hidden="true">→</span></a>
+        </div>
       </article>
       <article class="blog-card reveal">
         <div class="blog-top">
-          <span class="blog-cat">Diário PEI</span>
-          <span class="blog-soon">Em breve</span>
+          <span class="blog-cat">Educação</span>
         </div>
-        <h3>Em breve</h3>
-        <p>Orientações sobre inclusão, planos educacionais individualizados e o acompanhamento de alunos de inclusão na rotina da escola.</p>
+        <h3>Como transformar conhecimento em resultados reais no ambiente digital</h3>
+        <p>O problema não é falta de informação, é filtrar o que funciona e colocar em prática. Três pilares para aprender mais rápido e produzir mais no digital.</p>
+        <div class="spacer"></div>
+        <div class="blog-actions">
+          <a class="ler" href="#artigo-conhecimento-resultados-digitais">Ler artigo <span aria-hidden="true">→</span></a>
+          <a class="ext" href="https://wa.me/5512981411069" target="_blank" rel="noopener">Chamar no WhatsApp <span aria-hidden="true">→</span></a>
+        </div>
       </article>
     </div>
-    <p class="blog-note reveal">Quer sugerir um tema para os primeiros artigos? <a href="https://wa.me/5512981411069?text=Ol%C3%A1!%20Quero%20sugerir%20um%20tema%20para%20o%20blog%20da%20Prisma%20Digital." target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
+    <p class="blog-note reveal">Quer sugerir um tema para os próximos artigos? <a href="https://wa.me/5512981411069?text=Ol%C3%A1!%20Quero%20sugerir%20um%20tema%20para%20o%20blog%20da%20Prisma%20Digital." target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
+  </div>
+</section>
+
+<!-- Artigo 1 -->
+<section id="artigo-gestao-comercial-simples" class="article-section">
+  <div class="wrap">
+    <article class="article-wrap reveal">
+      <span class="article-cat">Gestão</span>
+      <h1>Sistema de gestão comercial simples: como organizar vendas e caixa sem planilhas</h1>
+      <div class="article-body">
+        <p>Quem toca um comércio ou presta serviço conhece bem a correria do balcão. Seja em uma oficina mecânica, uma loja de autopeças, um salão de beleza ou um comércio de bairro, o dono do negócio quase sempre faz tudo ao mesmo tempo: responde o cliente no WhatsApp, monta o orçamento, confere o estoque, fecha o caixa do dia e ainda precisa dar conta de emitir a nota fiscal.</p>
+        <p>O problema é que, no meio dessa correria, duas coisas costumam drenar o dinheiro da empresa todos os meses. A primeira são os orçamentos esquecidos: o cliente pede o valor, você anota num papel e nunca mais retorna — e a venda se perde. A segunda são os furos no fluxo de caixa, causados por anotações soltas em cadernos ou planilhas que ninguém consegue atualizar na pressa do atendimento.</p>
+        <p>O Prisma Gestão, o CRM criado pela Prisma Digital (antes chamado SimpleCRM), foi pensado exatamente para resolver essa dor. A proposta é direta: um programa para controle de clientes, orçamentos e caixa que seja limpo, rápido e que trabalhe por você — sem a complicação dos sistemas feitos para grandes empresas, onde você perde quinze minutos preenchendo cadastro só para registrar uma venda rápida.</p>
+        <h2>Os dois ralos de dinheiro do pequeno negócio</h2>
+        <p>Antes de falar de ferramenta, vale olhar para onde o dinheiro escapa. O orçamento esquecido é o mais silencioso: não aparece como prejuízo no caixa, aparece como venda que nunca aconteceu. Quando não existe um lugar único para acompanhar cada negociação, o retorno ao cliente depende da memória — e a memória falha justo nos dias mais cheios.</p>
+        <p>O segundo ralo é o caixa sem controle diário. Quando entradas e saídas vivem em papéis e planilhas diferentes, ninguém sabe ao certo quanto entrou hoje, quanto ainda falta receber e o que já foi gasto. O mês termina no vermelho sem que ninguém saiba exatamente por quê.</p>
+        <h2>Como funciona o controle de vendas e caixa sem retrabalho</h2>
+        <p>O maior ralo de tempo de qualquer pequeno negócio é ter que digitar a mesma informação três vezes: você anota o orçamento no papel, depois passa para uma planilha de caixa e ainda tenta lembrar de falar com o cliente na semana seguinte. No Prisma Gestão, uma única ação resolve toda a fila de tarefas.</p>
+        <h3>Funil Kanban: todos os orçamentos à vista</h3>
+        <p>Todos os pedidos e negociações ficam organizados em colunas simples, do primeiro contato até o fechamento. Você bate o olho na tela e sabe na hora quem está negociando e quanto dinheiro está na mesa — sem procurar papel nem abrir planilha.</p>
+        <h3>Faturamento e fluxo de caixa automáticos</h3>
+        <p>Assim que o cliente aprova o serviço e você move o cartão dele para a coluna de cliente ativo, o sistema faz o trabalho pesado sozinho. No mesmo instante, ele gera a fatura como paga na aba de faturamento e já soma o valor nas entradas do fluxo de caixa do dia. Nada de digitar o mesmo valor duas vezes.</p>
+        <h3>Pós-venda e fidelização de clientes</h3>
+        <p>Vender de novo para quem já conhece o seu trabalho é muito mais barato do que conquistar um cliente do zero. Ao fechar uma venda, o Prisma Gestão agenda sozinho um lembrete de pós-venda para 7 dias depois. Assim, você manda um WhatsApp rápido perguntando se ficou tudo certo com o serviço e registra a avaliação do cliente, de 1 a 5 estrelas.</p>
+        <h3>Nota fiscal sem copiar dado por dado</h3>
+        <p>Na hora de emitir a nota no site da prefeitura ou no seu emissor fiscal, basta clicar no botão de copiar dados para NF na tela de faturamento. O sistema junta razão social, telefone, e-mail e endereço já formatados — é só abrir o seu emissor e colar.</p>
+        <h2>No computador do balcão ou na tela do celular</h2>
+        <p>Quem trabalha atendendo público não fica sentado na frente do computador o dia inteiro. Por isso, o Prisma Gestão funciona direto no navegador de internet e conta com tecnologia de aplicativo leve para smartphones (PWA).</p>
+        <p>Ao abrir pelo celular, você instala o atalho na tela inicial em poucos segundos, sem baixar arquivos pesados nem ocupar a memória do aparelho. Dá para acompanhar quanto entrou no caixa hoje, lançar uma despesa rápida de balcão — como a compra de peças ou materiais — e conferir a agenda de retornos na palma da mão.</p>
+        <h2>Perguntas frequentes sobre gestão comercial para pequenas empresas</h2>
+        <p><strong>Qual o melhor sistema para substituir planilhas de vendas e caixa?</strong> O ideal para pequenos comércios é um sistema que una o funil de orçamentos ao fluxo de caixa diário, como o Prisma Gestão. Assim, quando uma venda é fechada, o valor entra automaticamente no financeiro, sem precisar preencher planilhas separadas.</p>
+        <p><strong>Preciso instalar algum programa pesado no computador?</strong> Não. O Prisma Gestão roda 100% on-line, direto no navegador do seu computador, ou como aplicativo leve no seu smartphone, mantendo seus dados salvos e seguros na nuvem.</p>
+        <p><strong>Como organizar o pós-venda de uma oficina ou comércio local?</strong> Com a automação do Prisma Gestão, todo orçamento fechado gera automaticamente um agendamento de retorno para a semana seguinte, garantindo que você acompanhe a satisfação do cliente no momento certo.</p>
+        <p>Organizar as vendas e o caixa da sua empresa não exige planilhas intermináveis nem sistemas caros. Comece pelo básico: um lugar único para os orçamentos, um caixa atualizado no dia e um retorno ao cliente depois da venda. O resto o sistema faz por você.</p>
+        <p>Conheça o Prisma Gestão e faça um cadastro gratuito de avaliação — e veja na prática como é rápido controlar seus clientes, seu caixa e seu pós-venda em um só lugar. Ficou alguma dúvida? Chame no WhatsApp.</p>
+      </div>
+      <div class="article-cta">
+        <a class="btn btn-primary" href="https://simplecrm-bay-eight.vercel.app/" target="_blank" rel="noopener">Conhecer o Prisma Gestão</a>
+        <a class="btn btn-wa" href="https://wa.me/5512981411069" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+      <a class="article-back" href="#blog"><span aria-hidden="true">←</span> Voltar ao blog</a>
+    </article>
+  </div>
+</section>
+
+<!-- Artigo 2 -->
+<section id="artigo-ia-gestao-escolar" class="article-section alt-art">
+  <div class="wrap">
+    <article class="article-wrap reveal">
+      <span class="article-cat">Educação</span>
+      <h1>Além da burocracia: como a inteligência artificial está transformando a rotina de diretores escolares</h1>
+      <div class="article-body">
+        <p>Estar à frente de uma escola exige paixão pela educação, resiliência e uma capacidade enorme de equilibrar demandas pedagógicas, financeiras, administrativas e legais. O diretor é quem mantém o coração da instituição pulsando — e, ao mesmo tempo, quem assina os papéis, responde os relatórios e garante que tudo esteja em conformidade.</p>
+        <p>Mas qual é a realidade do dia a dia da maioria das gestões escolares? Horas e horas preciosas consumidas por pilhas de relatórios intermináveis, redação de atas, controle de documentos, planilhas complexas e a constante preocupação com a conformidade jurídica, como a adequação à LGPD.</p>
+        <p>Quando a burocracia toma conta, onde fica o verdadeiro papel do gestor? Onde fica o foco no chão da escola, na escuta ativa dos alunos, no apoio aos professores e na inovação pedagógica?</p>
+        <h2>O desafio da gestão moderna: menos papel, mais estratégia</h2>
+        <p>Para liderar com excelência, é preciso romper o ciclo do esgotamento operacional. A boa notícia é que a tecnologia avançou a ponto de devolver o tempo ao seu principal dono: você, gestor.</p>
+        <p>A inteligência artificial deixou de ser ficção científica e se tornou a ferramenta mais poderosa para otimizar processos escolares. E não estamos falando apenas de escrever mais rápido. A IA moderna é capaz de automatizar a redação de atas e relatórios padronizados em segundos, interpretar grandes volumes de dados da escola — transformando números complexos em diagnósticos claros sobre evasão, desempenho e engajamento — e ajudar a manter a conformidade e a segurança jurídica na gestão de documentos sensíveis, respeitando integralmente a LGPD.</p>
+        <p>O resultado é uma mesa de trabalho mais livre e decisões pedagógicas embasadas em evidências claras e objetivas, em vez de achismo e urgência.</p>
+        <h2>Por onde começar sem complicar</h2>
+        <p>O erro mais comum é tentar mudar tudo de uma vez. O caminho mais seguro é começar por uma única tarefa repetitiva e medir o tempo que ela passa a tomar:</p>
+        <ol>
+          <li><strong>Escolha um documento que você escreve toda semana</strong> — uma ata, um comunicado ou um relatório — e use a IA para gerar a primeira versão, revisando antes de enviar.</li>
+          <li><strong>Organize os dados que você já tem</strong> — frequência, notas e participação — e peça à IA um resumo com os pontos de atenção da semana.</li>
+          <li><strong>Crie um modelo padrão</strong> para os documentos mais usados, para não recomeçar do zero a cada vez.</li>
+          <li><strong>Defina uma regra de privacidade</strong>: nenhum dado pessoal de aluno ou funcionário vai para ferramentas sem garantia de proteção — a LGPD vale para a IA também.</li>
+        </ol>
+        <p>Em poucas semanas, o ganho de tempo aparece — e aparece no lugar certo: nas conversas com professores, nas visitas às salas e no acompanhamento dos alunos.</p>
+        <h2>Formação: curso de inteligência artificial para gestão escolar</h2>
+        <p>Para ajudar diretores e diretoras a darem o primeiro passo rumo a uma gestão mais leve, moderna e estratégica, a Prisma Digital desenvolveu o curso de Inteligência Artificial Aplicada à Gestão Escolar Contemporânea.</p>
+        <p>Com uma carga horária prática de 30 horas — ideal para atividades complementares e capacitação continuada —, a formação foi desenhada especificamente para a realidade de quem administra escolas. Você aprende a implementar ferramentas de IA de forma segura, ética e descomplicada, eliminando a papelada e reassumindo o protagonismo da liderança na sua instituição.</p>
+        <p>O que você conquista no curso: agilidade no dia a dia, com a delegação de tarefas repetitivas para a IA e a privacidade dos dados de alunos e funcionários garantida; visão estratégica, com o uso de painéis e diagnósticos baseados em dados para guiar projetos pedagógicos assertivos; e certificação reconhecida, com 30 horas de capacitação de alta relevância para o seu desenvolvimento profissional.</p>
+        <p>Você não precisa carregar todo o peso do mundo administrativo sozinho. Dê o primeiro passo agora: chame no WhatsApp e conheça todos os detalhes do curso de Inteligência Artificial para Gestão Escolar — e descubra como transformar a rotina da sua instituição.</p>
+      </div>
+      <div class="article-cta">
+        <a class="btn btn-wa" href="https://wa.me/5512981411069" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+      <a class="article-back" href="#blog"><span aria-hidden="true">←</span> Voltar ao blog</a>
+    </article>
+  </div>
+</section>
+
+<!-- Artigo 3 -->
+<section id="artigo-conhecimento-resultados-digitais" class="article-section">
+  <div class="wrap">
+    <article class="article-wrap reveal">
+      <span class="article-cat">Educação</span>
+      <h1>Como transformar conhecimento em resultados reais no ambiente digital</h1>
+      <div class="article-body">
+        <p>No cenário atual de transformações rápidas na tecnologia, na educação e nos negócios, dominar novas competências deixou de ser um diferencial e passou a ser uma necessidade de sobrevivência profissional. Mas o grande desafio da maioria dos empreendedores, educadores e profissionais não é a falta de informação — é como filtrar o que realmente funciona e aplicar na prática.</p>
+        <p>Informação sobra. O que falta é método: escolher o que aprender, transformar o aprendizado em ação e usar a tecnologia para não perder tempo com o que pode ser automatizado. São três pilares que, juntos, aceleram o aprendizado e otimizam a produtividade digital.</p>
+        <h2>Pilar 1: curadoria estratégica</h2>
+        <p>Antes de começar qualquer curso, e-book ou ferramenta nova, responda a uma pergunta simples: qual problema concreto isso resolve para você agora? Se a resposta não for clara, o conteúdo vai para a lista de espera — não para a sua rotina.</p>
+        <p>Curadoria estratégica é escolher os infoprodutos e as ferramentas certos para o seu momento profissional. Um gestor escolar não precisa do mesmo curso que um dono de oficina, e um professor que está começando no digital não precisa da ferramenta mais avançada do mercado — precisa da mais simples que resolve o trabalho dele hoje.</p>
+        <p>Monte a sua lista com critério: um tema por vez, uma fonte principal e um prazo para concluir. Quando o aprendizado tem foco, ele termina — e o que termina, vira resultado.</p>
+        <h2>Pilar 2: aplicação ágil</h2>
+        <p>Conhecimento parado é só informação guardada. A diferença entre quem aprende e quem transforma está na velocidade entre a teoria e a prática: assistir a uma aula e, no mesmo dia, aplicar uma ideia dela no seu trabalho.</p>
+        <p>Métodos práticos para sair da teoria: escolha uma única ação para executar ao final de cada conteúdo — um texto, uma planilha, uma conversa, um teste. Registre o que funcionou e o que precisa de ajuste. E só então passe para o próximo tema. Projetos pequenos e concluídos valem mais do que cursos longos e inacabados — seja um curso, um e-book ou um projeto de aplicativo.</p>
+        <h2>Pilar 3: ferramentas inteligentes</h2>
+        <p>A tecnologia existe para otimizar rotinas complexas de gestão e ensino — não para complicá-las. A ferramenta certa é a que some no dia a dia: você abre, resolve e segue o trabalho, sem precisar de manual.</p>
+        <p>Vale para a gestão de uma escola, para o caixa de um comércio ou para a organização dos estudos: quando a ferramenta certa entra na rotina, sobra tempo para o que só uma pessoa pode fazer — ensinar, atender, decidir e criar.</p>
+        <h2>Um método simples para começar hoje</h2>
+        <ol>
+          <li><strong>Defina um objetivo concreto para os próximos 30 dias</strong> — algo que você consiga medir, como organizar o caixa, concluir um curso ou publicar a sua página.</li>
+          <li><strong>Escolha uma única fonte de aprendizado</strong> para esse objetivo e ignore o resto por enquanto.</li>
+          <li><strong>Aplique uma ideia por dia</strong>, mesmo que pequena, e anote o resultado.</li>
+          <li><strong>Revise no fim do mês</strong>: o que funcionou, continua; o que não funcionou, muda.</li>
+        </ol>
+        <p>Conhecimento só vira resultado quando sai da tela e entra na rotina. Comece pequeno, comece hoje — e, quando precisar de uma ferramenta ou de uma orientação para o próximo passo, chame no WhatsApp.</p>
+      </div>
+      <div class="article-cta">
+        <a class="btn btn-wa" href="https://wa.me/5512981411069" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+      <a class="article-back" href="#blog"><span aria-hidden="true">←</span> Voltar ao blog</a>
+    </article>
   </div>
 </section>
 
