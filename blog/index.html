@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Blog da Prisma Digital | Prisma Digital</title>
+<meta name="description" content="Artigos e dicas práticas sobre gestão, educação e tecnologia para o seu negócio e para a sua escola." />
+<meta name="author" content="Danny Bustamante — Prisma Digital" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#080e1a" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://blog.prismadigital.net.br/" />
+<link rel="alternate" hreflang="pt-BR" href="https://blog.prismadigital.net.br/" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:site_name" content="Prisma Digital" />
+<meta property="og:title" content="Blog da Prisma Digital | Prisma Digital" />
+<meta property="og:description" content="Artigos e dicas práticas sobre gestão, educação e tecnologia para o seu negócio e para a sua escola." />
+<meta property="og:url" content="https://blog.prismadigital.net.br/" />
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Blog da Prisma Digital | Prisma Digital" />
+<meta name="twitter:description" content="Artigos e dicas práticas sobre gestão, educação e tecnologia para o seu negócio e para a sua escola." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 3 L21 20 L3 20 Z' fill='none' stroke='%2322d3ee' stroke-width='2' stroke-linejoin='round'/></svg>" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Blog da Prisma Digital",
+  "description": "Artigos e dicas práticas sobre gestão, educação e tecnologia para o seu negócio e para a sua escola.",
+  "url": "https://blog.prismadigital.net.br/",
+  "inLanguage": "pt-BR",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Prisma Digital",
+    "url": "https://www.prismadigital.net.br/",
+    "founder": {
+      "@type": "Person",
+      "name": "Danny Bustamante"
+    }
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;overflow-x:hidden}
+  img,svg{display:block;max-width:100%}
+  :root{
+    --bg:#080e1a; --bg-2:#0c1526; --bg-3:#0f1b31;
+    --surface:#111e35; --surface-2:#162642; --surface-3:#1a2f52;
+    --ink:#f3f7fd; --ink-2:#dbe6f3; --muted:#a9bcd3; --muted-2:#8aa0b8;
+    --line:rgba(148,184,228,.16); --line-strong:rgba(148,184,228,.28);
+    --cyan:#22d3ee; --teal:#2dd4bf;
+    --wa:#22c55e; --wa-hover:#34d873; --wa-ink:#04150a;
+    --radius:18px;
+  }
+  body{background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;font-size:16px;line-height:1.65;min-height:100vh;display:flex;flex-direction:column}
+  main{flex:1}
+  h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.18;letter-spacing:-.022em;margin:0;color:var(--ink)}
+  p{margin:0}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:24px}
+  @media(max-width:480px){.wrap{padding-inline:18px}}
+  .spectrum{height:4px;background:linear-gradient(90deg,#f87171,#fb923c,#facc15,#4ade80,#22d3ee,#60a5fa)}
+
+  /* Botões */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:"Sora",sans-serif;font-weight:700;font-size:.95rem;line-height:1.2;text-decoration:none;border-radius:13px;padding:13px 22px;min-height:50px;border:1px solid transparent;cursor:pointer;text-align:center;transition:background .18s ease,transform .18s ease,border-color .18s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-wa{background:var(--wa);color:var(--wa-ink)}
+  .btn-wa:hover{background:var(--wa-hover)}
+  .btn-ghost{border-color:var(--line-strong);color:var(--ink);background:rgba(255,255,255,.03)}
+  .btn-ghost:hover{background:var(--surface)}
+  .btn-sm{padding:9px 16px;min-height:44px;font-size:.88rem;border-radius:11px}
+  .btn svg{flex:none}
+
+  /* Navegação */
+  .nav{position:sticky;top:0;z-index:60;background:rgba(8,14,26,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;gap:14px;padding-top:13px;padding-bottom:13px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;font-family:"Sora",sans-serif;font-weight:800;font-size:1.06rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+  .logo small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:.66rem;letter-spacing:.02em;color:var(--muted);white-space:normal;line-height:1.2}
+  .nav-links{display:flex;gap:6px;margin-left:auto;align-items:center;flex-wrap:wrap}
+  .nav-links a{text-decoration:none;font-size:.9rem;font-weight:700;color:var(--teal);padding:9px 12px;border-radius:9px;min-height:42px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+  .nav-links a:hover{color:var(--ink);background:var(--surface)}
+  .nav-cta{flex:none}
+  @media(max-width:680px){
+    .nav-links{order:3;width:100%;margin-left:0;padding-top:4px;border-top:1px solid var(--line)}
+    .nav-links a{padding:6px 4px;min-height:36px;font-size:.86rem}
+    .nav-cta{margin-left:auto}
+  }
+  @media(max-width:420px){.logo small{display:none}.nav-cta{padding-inline:13px;font-size:.84rem}}
+
+  /* Cabeçalho do Blog */
+  .blog-hero{position:relative;padding:64px 0 48px;background:radial-gradient(720px 380px at 88% -80px,rgba(34,211,238,.14),transparent 62%),radial-gradient(480px 280px at -80px 260px,rgba(45,212,191,.08),transparent 60%),var(--bg);border-bottom:1px solid var(--line)}
+  @media(max-width:640px){.blog-hero{padding:44px 0 36px}}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-strong);border-radius:999px;padding:7px 14px;font-size:.79rem;font-weight:700;color:var(--teal);margin-bottom:18px;background:rgba(45,212,191,.07);line-height:1.35}
+  .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--teal);flex:none}
+  .blog-hero h1{font-size:clamp(2rem,5vw,3rem);font-weight:800;margin-bottom:14px;overflow-wrap:break-word}
+  .blog-hero .lead{color:var(--muted);font-size:clamp(1rem,2.3vw,1.12rem);line-height:1.65;max-width:60ch;margin-bottom:26px}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  @media(max-width:480px){.hero-ctas .btn{width:100%}}
+
+  /* Lista de artigos */
+  .blog-list{padding:56px 0 72px}
+  @media(max-width:640px){.blog-list{padding:44px 0 56px}}
+  .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:860px){.blog-grid{grid-template-columns:1fr}}
+  .blog-card{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:var(--surface);display:flex;flex-direction:column;gap:12px;transition:border-color .18s ease,transform .18s ease}
+  .blog-card:hover{border-color:var(--line-strong);transform:translateY(-2px)}
+  .blog-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .blog-cat{font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--teal);background:rgba(45,212,191,.1);padding:4px 10px;border-radius:999px}
+  .blog-card h2{font-size:1.18rem;font-weight:700;line-height:1.3}
+  .blog-card h2 a{text-decoration:none}
+  .blog-card h2 a:hover{color:var(--cyan)}
+  .blog-card p{color:var(--muted);font-size:.94rem;line-height:1.62}
+  .blog-card .spacer{flex:1}
+  .blog-actions{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+  .blog-actions a{font-weight:800;font-size:.9rem;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;color:var(--cyan)}
+  .blog-actions a:hover{text-decoration:underline}
+
+  .blog-note{margin-top:34px;text-align:center;color:var(--muted);font-size:.95rem}
+  .blog-note a{color:var(--teal);font-weight:700;text-decoration:none}
+  .blog-note a:hover{text-decoration:underline}
+
+  /* Artigo em destaque */
+  .featured-article{padding:64px 0 76px;background:var(--bg-2);border-top:1px solid var(--line)}
+  @media(max-width:640px){.featured-article{padding:48px 0 56px}}
+  .featured-wrap{max-width:780px;margin-inline:auto}
+  .featured-badges{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .featured-pill{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#03161c;background:var(--cyan);padding:4px 11px;border-radius:999px}
+  .featured-wrap h2{font-size:clamp(1.6rem,4.4vw,2.25rem);font-weight:800;margin-bottom:22px;overflow-wrap:break-word}
+  .featured-wrap h2 a{text-decoration:none}
+  .featured-wrap h2 a:hover{color:var(--cyan)}
+  .article-body{color:var(--ink-2);font-size:1rem;line-height:1.75}
+  .article-body p{margin:0 0 16px}
+  .article-body h3{font-size:clamp(1.25rem,3.2vw,1.55rem);font-weight:700;margin:32px 0 12px;color:var(--ink)}
+  .article-body ol{margin:0 0 16px;padding-left:22px;display:grid;gap:10px}
+  .article-body li{line-height:1.65}
+  .article-body strong{color:var(--ink)}
+  .article-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+  @media(max-width:480px){.article-cta .btn{width:100%}}
+
+  /* Rodapé */
+  footer{border-top:1px solid var(--line);padding:34px 0 44px;background:var(--bg-2)}
+  .foot{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+  .foot p,.foot a{font-size:.86rem;color:var(--muted)}
+  .foot a{text-decoration:none;font-weight:700;padding:8px 6px;min-height:38px;display:inline-flex;align-items:center}
+  .foot a:hover{color:var(--ink)}
+  .foot-links{display:flex;gap:8px;flex-wrap:wrap}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn,.blog-card{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="spectrum" aria-hidden="true"></div>
+
+<!-- Navegação -->
+<nav class="nav" aria-label="Navegação do blog">
+  <div class="wrap nav-inner">
+    <a class="logo" href="https://blog.prismadigital.net.br/" aria-label="Blog da Prisma Digital — início">
+      <svg width="27" height="27" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 L21 20 L3 20 Z" stroke="#22d3ee" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 3 L12 20" stroke="#f87171" stroke-width="1.4"/><path d="M12 9 L18.5 20 M12 9 L5.5 20" stroke="#facc15" stroke-width="1.1" opacity="0.85"/></svg>
+      <span>Prisma Digital<small>Blog · Gestão, educação e tecnologia</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="https://www.prismadigital.net.br"><span aria-hidden="true">←</span> Voltar para a página principal</a>
+    </div>
+    <a class="btn btn-wa btn-sm nav-cta" href="https://wa.me/5512981411069" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</nav>
+
+<main>
+  <header class="blog-hero">
+    <div class="wrap">
+      <span class="eyebrow"><i aria-hidden="true"></i> Blog · Prisma Digital</span>
+      <h1>Blog da Prisma Digital</h1>
+      <p class="lead">Artigos e dicas práticas sobre gestão, educação e tecnologia para o seu negócio e para a sua escola.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="https://wa.me/5512981411069" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="https://www.prismadigital.net.br">Voltar para a página principal</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="blog-list" aria-label="Artigos publicados">
+    <div class="wrap">
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-top">
+            <span class="blog-cat">Gestão</span>
+          </div>
+          <h2><a href="https://blog.prismadigital.net.br/sistema-de-gestao-comercial-simples/">Sistema de gestão comercial simples: como organizar vendas e caixa sem planilhas</a></h2>
+          <p>Orçamentos esquecidos e caixa furado custam caro todo mês. Veja como um CRM simples organiza funil, faturamento e pós-venda sem planilhas nem sistemas complicados.</p>
+          <div class="spacer"></div>
+          <div class="blog-actions">
+            <a href="https://blog.prismadigital.net.br/sistema-de-gestao-comercial-simples/">Ler artigo <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-top">
+            <span class="blog-cat">Educação</span>
+          </div>
+          <h2><a href="https://blog.prismadigital.net.br/inteligencia-artificial-gestao-escolar/">Além da burocracia: como a inteligência artificial está transformando a rotina de diretores escolares</a></h2>
+          <p>Atas, relatórios e planilhas tomam o tempo que deveria ir para o chão da escola. Veja como a IA devolve horas à gestão e o que muda na rotina do diretor.</p>
+          <div class="spacer"></div>
+          <div class="blog-actions">
+            <a href="https://blog.prismadigital.net.br/inteligencia-artificial-gestao-escolar/">Ler artigo <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-top">
+            <span class="blog-cat">Educação</span>
+          </div>
+          <h2><a href="https://blog.prismadigital.net.br/transformar-conhecimento-resultados-digitais/">Como transformar conhecimento em resultados reais no ambiente digital</a></h2>
+          <p>O problema não é falta de informação, é filtrar o que funciona e colocar em prática. Três pilares para aprender mais rápido e produzir mais no digital.</p>
+          <div class="spacer"></div>
+          <div class="blog-actions">
+            <a href="https://blog.prismadigital.net.br/transformar-conhecimento-resultados-digitais/">Ler artigo <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+
+      <p class="blog-note">Quer sugerir um tema para os próximos artigos? <a href="https://wa.me/5512981411069" target="_blank" rel="noopener">Chame no WhatsApp</a>.</p>
+    </div>
+  </section>
+
+  <!-- Artigo em destaque (substituir este bloco sempre que entrar um artigo mais recente) -->
+  <section class="featured-article" aria-label="Artigo em destaque">
+    <div class="wrap">
+      <article class="featured-wrap">
+        <div class="featured-badges">
+          <span class="featured-pill">Artigo em destaque</span>
+          <span class="blog-cat">Educação</span>
+        </div>
+        <h2><a href="https://blog.prismadigital.net.br/inteligencia-artificial-gestao-escolar/">Além da burocracia: como a inteligência artificial está transformando a rotina de diretores escolares</a></h2>
+        <div class="article-body">
+          <p>Estar à frente de uma escola exige paixão pela educação, resiliência e uma capacidade enorme de equilibrar demandas pedagógicas, financeiras, administrativas e legais. O diretor é quem mantém o coração da instituição pulsando — e, ao mesmo tempo, quem assina os papéis, responde os relatórios e garante que tudo esteja em conformidade.</p>
+          <p>Mas qual é a realidade do dia a dia da maioria das gestões escolares? Horas e horas preciosas consumidas por pilhas de relatórios intermináveis, redação de atas, controle de documentos, planilhas complexas e a constante preocupação com a conformidade jurídica, como a adequação à LGPD.</p>
+          <p>Quando a burocracia toma conta, onde fica o verdadeiro papel do gestor? Onde fica o foco no chão da escola, na escuta ativa dos alunos, no apoio aos professores e na inovação pedagógica?</p>
+          <h3>O desafio da gestão moderna: menos papel, mais estratégia</h3>
+          <p>Para liderar com excelência, é preciso romper o ciclo do esgotamento operacional. A boa notícia é que a tecnologia avançou a ponto de devolver o tempo ao seu principal dono: você, gestor.</p>
+          <p>A inteligência artificial deixou de ser ficção científica e se tornou a ferramenta mais poderosa para otimizar processos escolares. E não estamos falando apenas de escrever mais rápido. A IA moderna é capaz de automatizar a redação de atas e relatórios padronizados em segundos, interpretar grandes volumes de dados da escola — transformando números complexos em diagnósticos claros sobre evasão, desempenho e engajamento — e ajudar a manter a conformidade e a segurança jurídica na gestão de documentos sensíveis, respeitando integralmente a LGPD.</p>
+          <p>O resultado é uma mesa de trabalho mais livre e decisões pedagógicas embasadas em evidências claras e objetivas, em vez de achismo e urgência.</p>
+          <h3>Por onde começar sem complicar</h3>
+          <p>O erro mais comum é tentar mudar tudo de uma vez. O caminho mais seguro é começar por uma única tarefa repetitiva e medir o tempo que ela passa a tomar:</p>
+          <ol>
+            <li><strong>Escolha um documento que você escreve toda semana</strong> — uma ata, um comunicado ou um relatório — e use a IA para gerar a primeira versão, revisando antes de enviar.</li>
+            <li><strong>Organize os dados que você já tem</strong> — frequência, notas e participação — e peça à IA um resumo com os pontos de atenção da semana.</li>
+            <li><strong>Crie um modelo padrão</strong> para os documentos mais usados, para não recomeçar do zero a cada vez.</li>
+            <li><strong>Defina uma regra de privacidade</strong>: nenhum dado pessoal de aluno ou funcionário vai para ferramentas sem garantia de proteção — a LGPD vale para a IA também.</li>
+          </ol>
+          <p>Em poucas semanas, o ganho de tempo aparece — e aparece no lugar certo: nas conversas com professores, nas visitas às salas e no acompanhamento dos alunos.</p>
+          <h3>Formação: curso de inteligência artificial para gestão escolar</h3>
+          <p>Para ajudar diretores e diretoras a darem o primeiro passo rumo a uma gestão mais leve, moderna e estratégica, a Prisma Digital desenvolveu o curso de Inteligência Artificial Aplicada à Gestão Escolar Contemporânea.</p>
+          <p>Com uma carga horária prática de 30 horas — ideal para atividades complementares e capacitação continuada —, a formação foi desenhada especificamente para a realidade de quem administra escolas. Você aprende a implementar ferramentas de IA de forma segura, ética e descomplicada, eliminando a papelada e reassumindo o protagonismo da liderança na sua instituição.</p>
+          <p>O que você conquista no curso: agilidade no dia a dia, com a delegação de tarefas repetitivas para a IA e a privacidade dos dados de alunos e funcionários garantida; visão estratégica, com o uso de painéis e diagnósticos baseados em dados para guiar projetos pedagógicos assertivos; e certificação reconhecida, com 30 horas de capacitação de alta relevância para o seu desenvolvimento profissional.</p>
+          <p>Você não precisa carregar todo o peso do mundo administrativo sozinho. Dê o primeiro passo agora: chame no WhatsApp e conheça todos os detalhes do curso de Inteligência Artificial para Gestão Escolar — e descubra como transformar a rotina da sua instituição.</p>
+        </div>
+        <div class="article-cta">
+          <a class="btn btn-wa" href="https://wa.me/5512981411069" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="https://blog.prismadigital.net.br/inteligencia-artificial-gestao-escolar/">Abrir página do artigo <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <!-- /Artigo em destaque -->
+</main>
+
+<!-- Rodapé -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <p><strong style="color:var(--ink)">Prisma Digital</strong> · Estratégia e landing pages de alta conversão<br />Lorena-SP · Fundado por Danny Bustamante</p>
+      <div class="foot-links">
+        <a href="https://www.prismadigital.net.br">Voltar para a página principal</a>
+        <a href="https://blog.prismadigital.net.br/">Blog</a>
+        <a href="https://www.instagram.com/prisma.digital.tec" target="_blank" rel="noopener">@prisma.digital.tec</a>
+        <a href="https://wa.me/5512981411069" target="_blank" rel="noopener">(12) 98141-1069</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
